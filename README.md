@@ -34,6 +34,10 @@
 <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail">
 </a>
 
+<a href="https://ankit-portfolio-nmu9.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=google-chrome">
+</a>
+
 </p>
 
 ---
